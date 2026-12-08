@@ -8,7 +8,6 @@ export type SectionId =
   | "about"
   | "testimonials"
   | "projects"
-  | "experience"
   | "services"
   | "workflow"
   | "github"
@@ -260,17 +259,6 @@ export interface Project {
   category: string;
 
   tags: string[];
-  order: number;
-  enabled?: boolean;
-}
-
-export interface ExperienceItem {
-  id: string;
-  role: string;
-  company: string;
-  period: string;
-  summary: string;
-  highlights?: string[];
   order: number;
   enabled?: boolean;
 }

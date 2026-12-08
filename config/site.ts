@@ -24,7 +24,7 @@ export const aboutItems: AboutItem[] = [
     id: "share",
     lead: "I'm studying computer science and engineering",
     illustration: "notebook",
-    body: "at VIT-AP, where I have an 8.80/10 CGPA. I was an AI engineering intern at Radialrust Technologies and a product design and simulation intern at Tech To Green.",
+    body: "at VIT-AP, where I have an 8.80/10 CGPA.",
   },
   {
     id: "learn",
@@ -147,7 +147,6 @@ export const siteConfig: PortfolioConfig = {
     "socials",
     "skills",
     "about",
-    "experience",
     "github",
   ],
   sectionFlags: {
@@ -162,7 +161,6 @@ export const siteConfig: PortfolioConfig = {
     certifications: false,
     insights: false,
     sponsors: false,
-    experience: true,
     services: false,
     workflow: false,
     github: true,

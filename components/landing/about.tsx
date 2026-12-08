@@ -26,6 +26,15 @@ export const About = () => {
           </li>
         ))}
       </ul>
+      <p className="px-6 pb-2">
+        <a
+          href="/anju-singh-resume.pdf"
+          download
+          className="text-sm font-medium text-muted-foreground underline decoration-dashed underline-offset-4 hover:text-foreground"
+        >
+          Download résumé
+        </a>
+      </p>
     </section>
   );
 };

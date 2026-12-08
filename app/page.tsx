@@ -5,7 +5,6 @@ import { Certifications } from "@/components/landing/certifications";
 import { ComponentHighlights } from "@/components/landing/component-highlights";
 import { CTA } from "@/components/landing/cta";
 import { DiwaliScene } from "@/components/landing/diwali-scene";
-import { Experience } from "@/components/landing/experience";
 import { Footer } from "@/components/landing/footer";
 import { GitHubSection } from "@/components/landing/github-section";
 import { Hero } from "@/components/landing/hero";
@@ -69,7 +68,6 @@ const staticSections: Record<Exclude<SectionId, "github">, ReactElement> = {
   certifications: <Certifications />,
   insights: <Insights />,
   sponsors: <SponsorsSection />,
-  experience: <Experience />,
   services: <Services />,
   workflow: <HowIWork />,
   contact: <CTA />,
