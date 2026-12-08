@@ -7,7 +7,7 @@ export const experienceConfig: ExperienceItem[] = [
     id: "radialrust",
     role: "AI Engineer Intern",
     company: "Radialrust Technologies",
-    period: "May – June 2026",
+    period: "April – July 2026",
     summary: "Built AI workflows for HR knowledge retrieval and automation.",
     highlights: [
       "Built Python, LangChain, and Ollama workflows that answer questions about internal documents.",
@@ -20,7 +20,7 @@ export const experienceConfig: ExperienceItem[] = [
     id: "tech-to-green",
     role: "Industrial Product Design & Simulation Intern",
     company: "Tech To Green Drone & Robotics",
-    period: "June – July 2025",
+    period: "Dec 2024 – Aug 2025",
     summary: "Designed and simulated engineering prototypes in Fusion 360.",
     highlights: [
       "Modeled an AI-enabled Smart Safety Helmet through iterative prototyping.",
