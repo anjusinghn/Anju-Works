@@ -207,5 +207,18 @@ export const projectsConfig: Project[] = [
     "enabled": true,
     "status": "shipped",
     "category": "Full-stack"
+  },
+  {
+    "id": "oem-fleet-service-orchestration",
+    "title": "OEM Fleet Service Orchestration",
+    "tagline": "Fleet maintenance planning from vehicle telemetry",
+    "description": "A fleet maintenance platform that turns vehicle telemetry into service priorities, recommends depots, and helps dispatchers plan repairs.",
+    "githubUrl": "https://github.com/anjusinghn/OEM_service_unit",
+    "tags": ["TypeScript", "Next.js", "PostgreSQL", "Redis", "LangChain"],
+    "order": 10,
+    "featured": true,
+    "status": "new",
+    "enabled": true,
+    "category": "2026"
   }
 ];
