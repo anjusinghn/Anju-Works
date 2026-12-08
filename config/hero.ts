@@ -6,7 +6,6 @@ export const heroConfig: HeroConfig = {
   waveEmoji: PeaceHandSticker,
   headline: ["Hi, I'm Anju,", "a software engineer"],
   headlineAfter: ".",
-  description:
-    "Computer science student at VIT-AP. I build AI assistants, automation workflows, and developer tools.",
+  description: "I build AI assistants, automation workflows, and developer tools.",
   descriptionHighlight: "AI assistants",
 };

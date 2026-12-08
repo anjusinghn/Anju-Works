@@ -78,7 +78,7 @@ export const siteConfig: PortfolioConfig = {
     titleTemplate: "%s | Anju Singh",
     shortTitle: "Anju Singh",
     description:
-      "Anju Singh studies computer science at VIT-AP and builds AI assistants, automation workflows, and developer tools.",
+      "Anju Singh builds AI assistants, automation workflows, and developer tools.",
     keywords: [
       "Anju Singh",
       "anjusinghn",
