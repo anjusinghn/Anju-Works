@@ -10,6 +10,23 @@ export const projectsSectionConfig = {
 
 export const projectsConfig: Project[] = [
   {
+    "id": "openlinear",
+    "title": "OpenLinear",
+    "tagline": "Kanban board for AI coding agents",
+    "description": "An MIT-licensed desktop app that turns tasks on a Kanban board into code changes and GitHub pull requests for review.",
+    "githubUrl": "https://github.com/anjusinghn/openlinear",
+    "liveUrl": "https://openlinear.tech/",
+    "tags": ["TypeScript", "Tauri", "Next.js"],
+    "order": 0,
+    "featured": true,
+    "status": "shipped",
+    "enabled": true,
+    "category": "2026",
+    "image": "/images/projects/openlinear.webp",
+    "imageAlt": "OpenLinear repository preview",
+    "imageSource": "github"
+  },
+  {
     "id": "distributed-version-control",
     "title": "Distributed Version Control",
     "tagline": "Git-inspired repository hosting",
